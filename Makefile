@@ -7,7 +7,7 @@ PUSH_PLATFORM ?= tg5040
 
 ARCHITECTURES := arm64
 
-SYNCTHING_VERSION ?= v2.1.7
+SYNCTHING_VERSION ?= v2.2.0
 # The last release of the Syncthing 1.x line. 1.x keeps its index in LevelDB
 # rather than SQLite, which is why it works on the exFAT and FAT32 cards MinUI
 # and NextUI require. The 1.x line is closed, so this pin is final, and
